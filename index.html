@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生活ステータスRPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>⚔ 生活ステータスRPG ⚔</h1>
+
+  <div class="panel">
+    <p>レベル: <span id="level">1</span></p>
+    <p>EXP: <span id="exp">0</span> / <span id="maxExp">100</span></p>
+    <div class="exp-bar">
+      <div class="exp-fill" id="expFill"></div>
+    </div>
+    <p>ステータスポイント: <span id="points">0</span></p>
+  </div>
+
+  <div class="panel">
+    <h3>📊 ステータス</h3>
+
+    <div class="stat">
+      💪 筋力: <span id="str">1</span>
+      <button onclick="addStat('str')">+</button>
+    </div>
+
+    <div class="stat">
+      🧠 知力: <span id="int">1</span>
+      <button onclick="addStat('int')">+</button>
+    </div>
+
+    <div class="stat">
+      ❤️ 体力: <span id="vit">1</span>
+      <button onclick="addStat('vit')">+</button>
+    </div>
+
+    <div class="stat">
+      ✨ 魅力: <span id="cha">1</span>
+      <button onclick="addStat('cha')">+</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>🎯 行動</h3>
+    <button onclick="action('exercise')">🏃 運動</button>
+    <button onclick="action('study')">📖 勉強</button>
+    <button onclick="action('life')">🛏 生活改善</button>
+    <button onclick="action('social')">🗣 発信・交流</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
